@@ -1,9 +1,12 @@
 # Pulmonix — Explainable AI for Chest X-Ray Analysis
 
-<p align="center">   <img src="assets/pulmonix.png" alt="Pulmonix Logo" width="140"> </p>
+<p align="center">
+  <img src="assets/pulmonix.png" alt="Pulmonix Logo" width="140">
+</p>
 
-<p align="center">   <strong>An explainable deep learning-based chest X-ray analysis and decision-support research prototype.</strong> </p>
-
+<p align="center">
+  <strong>An explainable deep learning-based chest X-ray analysis and decision-support research prototype.</strong>
+</p>
 
 ## Overview
 
@@ -180,32 +183,31 @@ Includes report customization, theme preferences, model information, storage man
 
 ### Dashboard
 
-|---|---|
-| ![Dashboard](screenshots/dashboard.png)|
+|                                         |
+| --------------------------------------- |
+| ![Dashboard](screenshots/dashboard.png) |
 
 ### Chest X-Ray Analysis
 
-| New Analysis | Analysis Results |
-|---|---|
+| New Analysis                                  | Analysis Results                                         |
+| --------------------------------------------- | -------------------------------------------------------- |
 | ![New Analysis](screenshots/new_analysis.png) | ![Analysis Results](screenshots/new_analysis_result.png) |
 
 ### Analysis History
 
-| Analysis History |
-|---|---|
+| Analysis History                    |
+| ----------------------------------- |
 | ![History](screenshots/history.png) |
-
 
 ### Dark Mode
 
-| Reports |
-|---|---|
+| Reports                                  |
+| ---------------------------------------- |
 | ![Settings](screenshots/report_page.png) |
 
 All screenshots are intended for application demonstration.
 
 [View all application screenshots](screenshots/)
-
 
 ## Technology Stack
 
