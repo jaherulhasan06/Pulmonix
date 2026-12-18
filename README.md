@@ -176,6 +176,37 @@ The application does not automatically generate clinical diagnoses or declare an
 
 Includes report customization, theme preferences, model information, storage management, system diagnostics, backup and restoration.
 
+## Application Screenshots
+
+### Dashboard
+
+|---|---|
+| ![Dashboard](screenshots/dashboard.png)|
+
+### Chest X-Ray Analysis
+
+| New Analysis | Analysis Results |
+|---|---|
+| ![New Analysis](screenshots/new_analysis.png) | ![Analysis Results](screenshots/new_analysis_result.png) |
+
+### Analysis History
+
+| Analysis History |
+|---|---|
+| ![History](screenshots/history.png) |
+
+
+### Dark Mode
+
+| Reports |
+|---|---|
+| ![Settings](screenshots/report_page.png) |
+
+All screenshots are intended for application demonstration.
+
+[View all application screenshots](screenshots/)
+
+
 ## Technology Stack
 
 | Technology   | Purpose                               |
