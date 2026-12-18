@@ -1,0 +1,31 @@
+{
+  "model": "Model A (best_weighted_model.pth, epoch 2)",
+  "labels": [
+    "Lung Opacity",
+    "Pleural Effusion",
+    "Edema",
+    "Atelectasis",
+    "Cardiomegaly",
+    "Pneumothorax"
+  ],
+  "thresholds": {
+    "Lung Opacity": 0.956,
+    "Pleural Effusion": 0.792,
+    "Edema": 0.771,
+    "Atelectasis": 0.964,
+    "Cardiomegaly": 0.797,
+    "Pneumothorax": 0.383
+  },
+  "input_size": 224,
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "intended_views": "frontal only"
+}

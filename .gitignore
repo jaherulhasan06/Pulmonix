@@ -1,0 +1,16 @@
+@'
+
+# Windows build environment
+.venv-build/
+
+# Private application data
+backups/
+*.sqlite-wal
+*.sqlite-shm
+*.db-journal
+settings.json
+
+# Distribution archives
+Pulmonix_v*.zip
+'@ | Add-Content .gitignore
+!/model/model_a_weights.pt

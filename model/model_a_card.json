@@ -1,0 +1,184 @@
+{
+  "model": "Model A - DenseNet121, 6 findings",
+  "checkpoint": "best_weighted_model.pth (epoch 2)",
+  "input": "224x224, 3-channel, ImageNet normalisation",
+  "thresholds_locked_from_validation": {
+    "Lung Opacity": 0.956,
+    "Pleural Effusion": 0.792,
+    "Edema": 0.771,
+    "Atelectasis": 0.964,
+    "Cardiomegaly": 0.797,
+    "Pneumothorax": 0.383
+  },
+  "validation": {
+    "macro_auroc": 0.8897,
+    "macro_auroc_ci95": [
+      0.8781,
+      0.898
+    ],
+    "per_class_auroc": {
+      "Lung Opacity": 0.8828,
+      "Pleural Effusion": 0.9614,
+      "Edema": 0.9113,
+      "Atelectasis": 0.807,
+      "Cardiomegaly": 0.929,
+      "Pneumothorax": 0.8466
+    },
+    "nih_macro_auroc_5_classes": 0.8744,
+    "nih_note": "NIH negatives are No-Finding only; Lung Opacity not evaluable; not comparable to CheXpert"
+  },
+  "locked_test": {
+    "source": "CheXpert test split, 22,007 images; thresholds fixed from validation",
+    "macro_auroc": 0.8727,
+    "macro_auroc_ci95": [
+      0.8624,
+      0.8849
+    ],
+    "frontal_macro_auroc": 0.8687,
+    "lateral_macro_auroc": 0.8519,
+    "per_class": [
+      {
+        "label": "Lung Opacity",
+        "n_pos": 10474,
+        "n_neg": 667,
+        "auroc": 0.8655,
+        "ci_lo": 0.8476,
+        "ci_hi": 0.8849,
+        "sens@thr": 0.8071,
+        "spec@thr": 0.8021
+      },
+      {
+        "label": "Pleural Effusion",
+        "n_pos": 8458,
+        "n_neg": 3399,
+        "auroc": 0.9571,
+        "ci_lo": 0.9523,
+        "ci_hi": 0.962,
+        "sens@thr": 0.9003,
+        "spec@thr": 0.9056
+      },
+      {
+        "label": "Edema",
+        "n_pos": 5235,
+        "n_neg": 1994,
+        "auroc": 0.9082,
+        "ci_lo": 0.9001,
+        "ci_hi": 0.9171,
+        "sens@thr": 0.8646,
+        "spec@thr": 0.8024
+      },
+      {
+        "label": "Atelectasis",
+        "n_pos": 3258,
+        "n_neg": 151,
+        "auroc": 0.7314,
+        "ci_lo": 0.6782,
+        "ci_hi": 0.7906,
+        "sens@thr": 0.8352,
+        "spec@thr": 0.5166
+      },
+      {
+        "label": "Cardiomegaly",
+        "n_pos": 2647,
+        "n_neg": 1118,
+        "auroc": 0.9355,
+        "ci_lo": 0.9239,
+        "ci_hi": 0.9463,
+        "sens@thr": 0.8527,
+        "spec@thr": 0.8873
+      },
+      {
+        "label": "Pneumothorax",
+        "n_pos": 1833,
+        "n_neg": 5708,
+        "auroc": 0.8384,
+        "ci_lo": 0.8218,
+        "ci_hi": 0.8544,
+        "sens@thr": 0.7654,
+        "spec@thr": 0.7663
+      }
+    ]
+  },
+  "external_check_valid_csv": {
+    "source": "CheXpert official valid.csv, 234 images, no uncertain labels, 0 patient overlap with train/val/test; evaluation only",
+    "macro_auroc": 0.8634,
+    "macro_auroc_ci95": [
+      0.8284,
+      0.9075
+    ],
+    "per_class": [
+      {
+        "label": "Lung Opacity",
+        "n_pos": 126,
+        "n_neg": 108,
+        "auroc": 0.9119,
+        "ci_lo": 0.8669,
+        "ci_hi": 0.9455,
+        "sens@thr": 0.7698,
+        "spec@thr": 0.8796
+      },
+      {
+        "label": "Pleural Effusion",
+        "n_pos": 67,
+        "n_neg": 167,
+        "auroc": 0.9014,
+        "ci_lo": 0.8594,
+        "ci_hi": 0.9388,
+        "sens@thr": 0.8358,
+        "spec@thr": 0.7964
+      },
+      {
+        "label": "Edema",
+        "n_pos": 45,
+        "n_neg": 189,
+        "auroc": 0.9019,
+        "ci_lo": 0.8522,
+        "ci_hi": 0.9472,
+        "sens@thr": 0.8667,
+        "spec@thr": 0.7407
+      },
+      {
+        "label": "Atelectasis",
+        "n_pos": 80,
+        "n_neg": 154,
+        "auroc": 0.8157,
+        "ci_lo": 0.7454,
+        "ci_hi": 0.8693,
+        "sens@thr": 0.8875,
+        "spec@thr": 0.5779
+      },
+      {
+        "label": "Cardiomegaly",
+        "n_pos": 68,
+        "n_neg": 166,
+        "auroc": 0.8523,
+        "ci_lo": 0.7947,
+        "ci_hi": 0.9005,
+        "sens@thr": 0.6324,
+        "spec@thr": 0.8494
+      },
+      {
+        "label": "Pneumothorax",
+        "n_pos": 8,
+        "n_neg": 226,
+        "auroc": 0.797,
+        "ci_lo": 0.633,
+        "ci_hi": 0.9986,
+        "sens@thr": 0.625,
+        "spec@thr": 0.8274
+      }
+    ],
+    "note": "Pneumothorax has only 8 positives; its interval is not informative"
+  },
+  "gate": {
+    "method": "Mahalanobis distance on Model A 1024-d features",
+    "pass_max": 465,
+    "reject_above": 668,
+    "rule": "pass threshold = 99th percentile, reject = 99.9th percentile of held-out real chest X-ray scores"
+  },
+  "tta": "evaluated, not adopted (+0.0008 macro AUROC, CI -0.0003 to +0.0018)",
+  "notes": {
+    "Atelectasis": "Lower reliability: AUROC 0.73-0.82 across three evaluations; specificity at locked threshold 0.52-0.65",
+    "views": "Validated on frontal images; lateral views score lower"
+  }
+}

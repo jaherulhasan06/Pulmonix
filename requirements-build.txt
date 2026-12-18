@@ -1,0 +1,7 @@
+# Used by build_windows.bat (PyTorch is installed separately, CPU build, from download.pytorch.org)
+PySide6>=6.6
+numpy
+pillow
+pydicom>=2.4
+pyinstaller>=6.6
+segno
