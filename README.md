@@ -199,7 +199,7 @@ Includes report customization, theme preferences, model information, storage man
 | ----------------------------------- |
 | ![History](screenshots/history.png) |
 
-### Dark Mode
+### Report Page
 
 | Reports                                  |
 | ---------------------------------------- |
